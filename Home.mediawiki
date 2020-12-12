@@ -21,4 +21,4 @@ Explore the various pages to get started on your success journey!
   * How to get a full-time offer
   * Negotiating multiple offers
 
- [[linked page|new page test]].
+ [[linked page|newpage]].
