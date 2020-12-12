@@ -20,3 +20,5 @@ Explore the various pages to get started on your success journey!
   * Nailing the technical interview
   * How to get a full-time offer
   * Negotiating multiple offers
+
+link to new page
