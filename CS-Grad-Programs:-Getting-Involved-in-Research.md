@@ -79,7 +79,9 @@ It is also easier to transition into pure machine learning if you already have s
 
 3. You may not need to be limited to just CS professors! ECS as a whole has a bunch of groups which do interesting CS-related things, so be sure to check out ECS faculty lists as well. Furthermore, if you want to go into, say, computational biology, it would behoove you to also try to join computational biology labs which probably aren't going to be listed within the CS department! 
 
-## REUs
-
 ## Alternatives
-[ACM Research](https://github.com/ACM-Research)
+In addition to simply emailing professors, there are other ways to get involved in research as well.
+The CS department offers a course `CS 4v98` which you can enroll in which pairs you with a professor and has you do a project through the course of the semester.
+Furthermore, you are always welcome to continue research with that professor after the semester is over (assuming you performed reasonably and had something to show afterwards).
+
+Lastly, you may also consider ACM Research, which is run by our very own officers. ACM Research is a semester long program which puts you into a group of 4-5 students and assigns an officer who has research experience to lead your group. Some of these groups have in the past been advised by tenured CS faculty, and to my knowledge ACM Research is trying to have all the projects eventually be sponsored by faculty. You can check out some of the past projects [here](https://github.com/ACM-Research). Each should have either an uploaded talk or poster that you can check out! Apps for research open at the beginning of each semester, and should be available [here](http://acmutd.co/apply).
