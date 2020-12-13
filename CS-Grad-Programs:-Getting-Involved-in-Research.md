@@ -79,7 +79,7 @@ It is also easier to transition into pure machine learning if you already have s
 
 3. You may not need to be limited to just CS professors! ECS as a whole has a bunch of groups which do interesting CS-related things, so be sure to check out ECS faculty lists as well. Furthermore, if you want to go into, say, computational biology, it would behoove you to also try to join computational biology labs which probably aren't going to be listed within the CS department! 
 
-## Alternatives
+## Alternative Methods to Gain Research Experience
 In addition to simply emailing professors, there are other ways to get involved in research as well.
 The CS department offers a course `CS 4v98` which you can enroll in which pairs you with a professor and has you do a project through the course of the semester.
 Furthermore, you are always welcome to continue research with that professor after the semester is over (assuming you performed reasonably and had something to show afterwards).
