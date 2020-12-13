@@ -15,7 +15,7 @@ Explore the various pages to get started on your success journey!
 * Preparing for grad school applications
   * Why you should consider an MS / PhD in CS
   * How to get into a good CS grad program
-    * Introduction
+    * [[Introduction|CS Grad Programs: Introduction]]
     * Focus
     * Courses, Tips, Double Majoring, and "Mathematical Maturity"
     * CV Progression and Summer Research Internships
