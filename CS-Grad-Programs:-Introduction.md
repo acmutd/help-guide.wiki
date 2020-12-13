@@ -7,6 +7,6 @@ In addition, I will also post links to various previous application materials of
 
 I am always happy to mentor students who are excited and motivated to pursue research careers, as I believe we are far too few amongst the throng of industry-centered students.
 If you fall into this category and plan to apply outside of UTD for PhD programs in computer science, definitely feel free to reach out to me (you will certainly find up-to-date contact info on my [personal site](http://sid.devic.us/)) if you have any questions that could not be answered by this guide.
-I am also happy to give feedback on Goldwater / NSF GRFP / DoD NDSEG applications at any stage, although your professor is still your most important contact for these.
+I am also happy to give feedback on any of your applications for anything, although you should always get general feedback from your research advisor first.
 
 Good luck!
