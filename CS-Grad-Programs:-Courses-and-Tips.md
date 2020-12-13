@@ -9,3 +9,5 @@ author: sid devic, editors:
 
 * This always holds, but definitely use your friends, ratemyprofessor, and UTDgrades when choosing your professors.
 
+* Try to get into the CS [Computing Scholars Honors Program](http://cs.utdallas.edu/computingscholars/) (CS^2) if you can. Note that you don't have to take every course honors if you don't want. It just opens up a new set of professors for you to choose from, some of which are worse and some of which are better. You can try to bridge into the program at the end of each semester. Dr. Page sends out an email to the entire CS dept. with instructions on how to register for the exam. Although you need a certain number of honors courses to graduate with CS^2, graduate courses also fulfill that requirement, and if you aren't doing a double major you may have time to take graduate courses as well (through [fast track](https://engineering.utdallas.edu/academics/undergraduate-majors/fast-track/)). Lastly, don't worry if you try and fail to get in, although there are a lot of bright kids in CS^2, there are many more who don't care about the program.
+
