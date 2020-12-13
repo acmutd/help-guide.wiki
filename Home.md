@@ -17,7 +17,7 @@ Explore the various pages to get started on your success journey!
   * How to get into a good CS grad program
     * [[Introduction|CS Grad Programs: Introduction]]
     * [[Getting Involved in Research|CS Grad Programs: Getting Involved in Research]]
-    * Courses, Tips, Double Majoring, and "Mathematical Maturity"
+    * [[Courses and Tips|CS Grad Programs: Courses and Tips]]
     * CV Progression and Summer Research Internships
     * Fellowships and Scholarships
     * Personal Site
