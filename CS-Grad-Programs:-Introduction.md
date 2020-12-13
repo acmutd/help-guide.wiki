@@ -1,4 +1,4 @@
-author: Sid Devic
+author: siddartha devic
 
 # Introduction
 If you have either decided on or are deliberating pursuing an MS or PhD in computer science, and are wondering what steps you should take towards this goal, then you have come to the right place! 
