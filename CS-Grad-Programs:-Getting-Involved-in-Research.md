@@ -26,10 +26,9 @@ However, you can still get a broad idea of what people are working on with this 
 For example, if I know I want to perform research with neural networks, then I should look for the machine learning professors who have used neural networks or "deep learning" in any of their recent publications.
 
 Continuing like this, you may find anywhere from two to ten professors whom you are interested in working with.
-The next step is to figure out how to start working with them.
-A couple professors (especially in machine learning due to the popularity of the field), explicitly state that undergrads / grads who want to work with them should first take, and perform well in, the course that they teach.
-Now this i
-
+The next step is to contact them. If they do not have specific instructions on their personal site, you can simply go ahead and shoot them an email.
+I dug up an email from my first semester freshman year as an example.
+The professor ended up responding and accepting me, and I have worked with him ever since!
 
 ```
 Hi Prof. [X],
@@ -58,6 +57,27 @@ setting would be a big step towards achieving my academic goals. Thank you in ad
 Regards,
 Sid Devic
 ```
+There are a couple things to highlight here. 
+* Keep the email relatively short. Professors are in general very busy and do not want to read your 1000 word essay on why you think machine learning will change the world.
+* Start with a brief summary of your background and why you are interested in the field. A demonstrated history or propensity for the subject you want to do research in is also valuable. This could come in the form of previous courses you have taken or demonstrated interest through online courses / independent projects.
+* Finish with how the professors interests and goals relate to yours. In the above example, I state that this particular professor I emailed has an interest in provable / mathematically grounded methods in machine learning, which was what I was interested in pursuing: "my dream is to approach artificial intelligence from a more fundamental cs/math perspective".
+* The only change I would make to this email is to change "dream" -> "goal" (dream is a bit corny). I would also perhaps add that my goal is to pursue a PhD in this subject. This would demonstrate that I am serious about the research I am inquiring about. (It is fine if you do not add that you would like to pursue a PhD, especially if you are not sure yet! Just be sure to put it in if you are leaning towards it as an option).
+* At the time of writing this email, I had no resume/CV. If you already have a CV, go ahead and say "I have attached my CV for further information", and attach your CV.
+
+This professor responded to me, but I believe I emailed two other machine learning professors and got no response (which is reasonable, as a freshman with no GPA or experience...). I would give a maximum of 4 weekdays before giving up on a particular professor and trying to email a new one. Be aware that you may not get your first choice! However, every experience is valuable, and you can ultimately move around labs or do two at a time once you gain some knowledge and demonstrated skills.
+
+### Notes
+1. A couple professors (especially in machine learning due to the popularity of the field), explicitly state that undergrads / grads who want to work with them should first take, and perform well in, a course that they teach.
+You are still welcome to take a crack at working with these professors, but they may get annoyed since it is stated on their website so they may just not respond.
+If you _really_ want to work with a particular professor and they do not respond, I would try to work with either another professor whom they collaborate with, or any professor wherein you can gain relevant experience.
+This would allow you to maybe work with your first choice professor maybe 6-12 months down the line!
+
+2. For those of you interested in machine learning keep your eyes open for more "applied" positions.
+For example, I joined a lab which _applied_ neural nets and some reinforcement learning stuff to problems in computer networking.
+This gave me a super relevant skillset which helped me to get a research internship down the line.
+It is also easier to transition into pure machine learning if you already have some sort of background.
+
+3. You may not need to be limited to just CS professors! ECS as a whole has a bunch of groups which do interesting CS-related things, so be sure to check out ECS faculty lists as well. Furthermore, if you want to go into, say, computational biology, it would behoove you to also try to join computational biology labs which probably aren't going to be listed within the CS department! 
 
 ## REUs
 
