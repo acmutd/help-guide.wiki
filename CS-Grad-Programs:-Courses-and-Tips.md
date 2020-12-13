@@ -1,3 +1,6 @@
+author: sid devic, editors:
+
+# Four Year Plan and Tips
 [Here](https://github.com/acmutd/help-guide/blob/main/CS_Grad_Programs/4_year_plan.png) was my full four year degree plan. I made this first semester freshman year (with minor modifications along the way), and highly encourage you to do the same. I will give some general tips when selecting your courses. [these are my opinions]
 
 * Take courses your don't care about at a local community college. For example, history, government, art, perhaps physics. This will make your life easier (and perhaps even cheaper), and will let you take these courses over the summer of winter while you may have less going on.
