@@ -43,10 +43,13 @@ Furthermore, **taking more math classes does indeed make you better at problem s
 So with regards to all of these three points, you have to _personally_ weigh the value you will receive from your double major vs. the effort and time required to complete it.
 
 # "Mathematical Maturity"
-A crucial aspect of research in CS that I have personally observed as I gathered information for applying to PhD programs was that many professors are keen on recruiting PhD students with a ``strong mathematical maturity''.
-Generally, this means demonstrating through courses or research that you are \textit{not horrible} at math, and can formulate ideas, solve problems, and apply mathematical tools and techniques at some level of proficiency.
+A crucial aspect of research in CS that I have personally observed as I gathered information for applying to programs was that many professors are keen on recruiting PhD students with a "strong mathematical maturity".
+Generally, this means demonstrating through courses or research that you are _not horrible_ at math, and can formulate ideas, solve problems, and apply mathematical tools and techniques at some level of proficiency.
 
-If you pursue a double degree in math (with good grades), then it is pretty much confirmed that you have some level of mathematical maturity.
+Now I can already here you saying: "oh but sid, I am not gonna do theoretical research. I wanna do stuff that's actually useful!". As a short rebuttal, consider how you proliferate your work: publications. If you are explaining something with text, the most useful and descriptive tools at your disposal are 1) diagrams, and 2) mathematical formulae. **Even if your work does not have a significant mathematical component, being able to express and relate it more abstractly with other techniques is an invaluable skill.**
+In addition, mathematical proficiency often comes hand in hand with raw problem solving and critical thinking ability, both of which are extremely important while conducting research independently.
+
+Returning to how to address this, if you pursue a double degree in math (with good grades), then it is pretty much confirmed that you have some level of mathematical maturity.
 However, if you have just a CS major and received B's in all your required math courses, then clearly there is reason to doubt your mathematical proficiency.
 
 Outside of pursuing a double major, there are numerous ways to display your proficiency. You can take useful upper division math classes like Mathematical Analysis I \& II and perform well in them (without pursuing a double major).
