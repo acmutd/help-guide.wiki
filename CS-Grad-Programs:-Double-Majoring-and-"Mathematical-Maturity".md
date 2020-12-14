@@ -3,7 +3,7 @@ author: sid devic, editors:
 # Should I Double Major?
 I personally pursued a degree in mathematics (pure math concentration) alongside my CS degree. 
 I decided on this at around halfway through my first semester, as I realized that just the CS degree would **not** prepare me for what I wanted to pursue a PhD in (theoretical machine learning).
-In addition, my research advisor had also encouraged me to take plenty of math courses, often saying things like ``more math is always good''.
+In addition, my research advisor had also encouraged me to take plenty of math courses, often saying things like "more math is always good".
 Doing a double major at a public university like UTD can really be a pain in the butt, and this may contribute to less students successfully completing both majors as you enter upper division courses. 
 For example, there was only a single class overlapping for me (numerical analysis) that was not a core class.
 In contrast, my friends at other universities who pursued double majors took a far less _number_ of courses than I did, although that says nothing about the general difficulty difference.
