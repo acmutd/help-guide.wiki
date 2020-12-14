@@ -4,11 +4,14 @@ author: sid devic, editors:
 I personally pursued a degree in mathematics (pure math concentration) alongside my CS degree. 
 I decided on this at around halfway through my first semester, as I realized that just the CS degree would **not** prepare me for what I wanted to pursue a PhD in (theoretical machine learning).
 In addition, my research advisor had also encouraged me to take plenty of math courses, often saying things like "more math is always good".
-Doing a double major at a public university like UTD can really be a pain in the butt, and this may contribute to less students successfully completing both majors as you enter upper division courses. 
+
+Doing a double major at a public university like UTD can really be a pain in the butt and should be considered carefully. 
 For example, there was only a single class overlapping for me (numerical analysis) that was not a core class.
 In contrast, my friends at other universities who pursued double majors took a far less _number_ of courses than I did, although that says nothing about the general difficulty difference.
-Nonetheless, I only took 20 hours total my senior year, so I don't think it ended up being too bad.
-If you came in with a lot of AP/IB credits, or perhaps take courses over the summer at a community college or UTD, your life as a double major will be a lot easier.
+Furthermore, as you enter upper division courses, there are many less students who keep their double major and still perform relatively well (anecdotally). 
+
+If you came in with a lot of AP/IB credits, or perhaps take courses over the summer at a community college or UTD, your life as a double major will be a lot easier. Using both, I was able to take only 20 hours total my senior year.
+This allowed me to put more focus on my applications my first semester, and chill out my second.
 
 The decision to pursue a double major should be determined by at least three factors. 
 1. Will pursuing a double major **significantly** lower the amount of effort and time you can give to research?
