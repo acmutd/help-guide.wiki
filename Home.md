@@ -18,7 +18,7 @@ Explore the various pages to get started on your success journey!
     * [[Introduction|CS Grad Programs: Introduction]]
     * [[Getting Involved in Research|CS Grad Programs: Getting Involved in Research]]
     * [[Courses and Tips|CS Grad Programs: Courses and Tips]]
-    * [[Double Major and "Mathematical Maturity"|CS Grad Programs: Double Major and "Mathematical Maturity"]]
+    * [[Double Majoring and "Mathematical Maturity"|CS Grad Programs: Double Majoring and "Mathematical Maturity"]]
     * CV Progression and Summer Research Internships
     * Fellowships and Scholarships
     * Personal Site
