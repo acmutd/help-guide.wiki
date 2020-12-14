@@ -16,6 +16,7 @@ Explore the various pages to get started on your success journey!
   * Why you should consider an MS / PhD in CS
   * How to get into a good CS grad program
     * [[Introduction|CS Grad Programs: Introduction]]
+    * [[Misconceptions|CS Grad Programs: Misconceptions]]
     * [[Getting Involved in Research|CS Grad Programs: Getting Involved in Research]]
     * [[Courses and Tips|CS Grad Programs: Courses and Tips]]
     * [[Double Majoring and "Mathematical Maturity"|CS Grad Programs: Double Majoring and "Mathematical Maturity"]]
