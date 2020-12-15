@@ -8,9 +8,9 @@ Explore the various pages to get started on your success journey!
 
 * UTD
   * Student Orgs
-  * Imposter Syndrome
+  * [[Imposter Syndrome|UTD: Imposter Syndrome]]
 * Academics
-  * Finding the right classes
+  * [[Finding the Right Classes|Academics: Finding the Right Classes]]
   * Office Hours
 * Preparing for grad school applications
   * Why you should consider an MS / PhD in CS
