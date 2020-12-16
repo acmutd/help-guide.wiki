@@ -26,6 +26,8 @@ Explore the various pages to get started on your success journey!
     * PhD Applications
     * Additional resources
 * Preparing for CS industry
+  * [[Introduction|CS Industry: Introduction]]
+  * Game Plan
   * Creating a bomb resume
   * Attending Career/Intern Fairs
   * Nailing the technical interview
