@@ -21,7 +21,7 @@ Experience and success derive from effort and time spent in lab.
 If all your time is spent studying due to your double major, you will have less time to perform research, and less chance to finish or submit a publication.
 Personally, I do think that I could have spent more time in lab if I _did not_ pursue a double major, but I would like to think that I eventually found that balance of research and classwork that allowed me to be reasonably productive in both (did fine in classes, published some stuff during my undergrad).
 
-2. Are you interested / motivated enough to make it through?
+2. _Are you interested / motivated enough to make it through?_
 
 Motivation or discipline will be a **huge** factor in pursuing a second major. 
 In all likelihood, there is a reason you chose your primary major (be it CS or something else), and that was because it was the subject you found most interesting.
@@ -34,7 +34,7 @@ You may find yourself needing to take a whole bunch of courses that you don't re
 If you find yourself in this kind of situation, maybe consider just finishing the minor, or even only taking the courses that you are interested in.
 You can list these courses on your CV under "relevant courses", and even mention them when applying to summer programs, PhD programs, etc.
 
-3. Do you believe it will be help you down the line?
+3. _Do you believe it will be help you down the line?_
 
 On the other hand, without the required courses within the math major, I would never have been introduced to differential geometry, topology, algebra, and other topics that I eventually found interesting (and even useful at times)!
 With regard to _edification_, these required courses certainly contributed to my intellectual development.
@@ -53,8 +53,9 @@ Returning to how to address this, if you pursue a double degree in math (with go
 However, if you have just a CS major and received B's in all your required math courses, then clearly there is reason to doubt your mathematical proficiency.
 
 Outside of pursuing a double major, there are numerous ways to display your proficiency. You can take useful upper division math classes like Mathematical Analysis I \& II and perform well in them (without pursuing a double major).
-If your research has a strong theoretical component (e.g. if you do computational geometry within our strong UTD group), then you can ask your research advisor to emphasize your mathematical rigour within their letter of recommendation.
-Lastly, you may want to consider pursuing independent projects. For example, the UTD Math department has a semester long \href{https://www.utd-drp.com/}{Directed Reading Program} which I partook in at some point. 
-In this program, you are paired with a PhD student and meet weekly to work through a mathematical text. I selected the classic text ``The Elements of Statistical Learning'' \cite{elements_stat_learning}, and ended up writing \href{http://sid.devic.us/files/DRP_Notes.pdf}{some notes} on the introductory chapter with my Stat PhD mentor. You can see (more impressively) what others did \href{https://www.utd-drp.com/file-share}{here}.
+If your research has a strong theoretical component (e.g. if you do computational geometry within our strong UTD group), then you can ask your research advisor to emphasize your mathematical rigor within their letter of recommendation.
+Lastly, you may want to consider pursuing independent projects. For example, the UTD Math department has a semester long [Directed Reading Program](https://www.utd-drp.com/) which I partook in at some point. 
+In this program, you are paired with a PhD student and meet weekly to work through a mathematical text. I selected the classic text **The Elements of Statistical Learning** (Friedman et al.), and ended up writing [some notes](http://sid.devic.us/files/DRP_Notes.pdf) on the introductory chapter with my Stat PhD mentor. This was helpful to include on my CV in some applications, or perhaps mentioned in my personal statement.
+More impressively, you can see what others did [here](https://www.utd-drp.com/file-share).
 
-Ultimately, recognizing that you may not have enough background for your intended research direction is important regardless of your discipline. Working to ``fill these gaps'' in your background will help you become a stronger candidate for almost everything moving forward.
+Ultimately, recognizing that you may not have enough background for your intended research direction is important regardless of your discipline. Working to fill these gaps in your background will help you become a stronger candidate for almost everything moving forward.
