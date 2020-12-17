@@ -1,5 +1,3 @@
-author: sid devic, edits:
-
 # Introduction
 If you have either decided on or are deliberating pursuing a research-focused MS or a PhD in computer science and are wondering what steps you should take towards this goal, then you have come to the right place!
 In this section of the guide, I will (unsolicitedly) share what I have learned from my time at UTD pursuing academic and summer research, applying for fellowships and scholarships, and ultimately applying to PhD programs in computer science.
