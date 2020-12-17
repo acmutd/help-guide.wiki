@@ -53,7 +53,7 @@ Returning to how to address this, if you pursue a double degree in math (with go
 However, if you have just a CS major and received B's in all your required math courses, then clearly there is reason to doubt your mathematical proficiency.
 
 Outside of pursuing a double major, there are numerous ways to display your proficiency. You can take useful upper division math classes like Mathematical Analysis I \& II and perform well in them (without pursuing a double major).
-If your research has a strong theoretical component (e.g. if you do computational geometry within our strong UTD group), then you can ask your research advisor to emphasize your mathematical rigor within their letter of recommendation.
+If your research has a strong theoretical component (e.g. if you do theory research within our strong UTD computational geometry group), then you can ask your research advisor to emphasize your mathematical rigor within their letter of recommendation.
 Lastly, you may want to consider pursuing independent projects. For example, the UTD Math department has a semester long [Directed Reading Program](https://www.utd-drp.com/) which I partook in at some point. 
 In this program, you are paired with a PhD student and meet weekly to work through a mathematical text. I selected the classic text **The Elements of Statistical Learning** (Friedman et al.), and ended up writing [some notes](http://sid.devic.us/files/DRP_Notes.pdf) on the introductory chapter with my Stat PhD mentor. This was helpful to include on my CV in some applications, or perhaps mentioned in my personal statement.
 More impressively, you can see what others did [here](https://www.utd-drp.com/file-share).
