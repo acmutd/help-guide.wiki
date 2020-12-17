@@ -20,3 +20,5 @@ Nonetheless, I did go to every career and intern fair UTD offered (so at least 3
 At the time, I was not 100% set on research, so I did try a fair amount to get a SWE internship, although with no success.
 
 By the time of my [2018-04-24](https://drive.google.com/file/d/1GyaPQEjnF5Ff7nNzR38zkY6VS4l-V2c3/view?usp=sharing) CV, I realized that I could start taking advantage of hackathons. Hackathons give you the opportunity to boost your resume with side-projects, and if they are related to aspects of research which you would like to go into, it will give you the opportunity to talk about something research-related during interviews down the line.
+
+## Year 2
