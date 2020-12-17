@@ -1,3 +1,5 @@
+author: mustafa sadriwala, edits:
+
 # Imposter Syndrome
 
 ## Introduction
