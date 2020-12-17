@@ -5,7 +5,7 @@
 [[Finding the Right Classes|Academics: Finding the Right Classes]]
 
 # CS Grad Programs
-[[Why you should consider an MS PhD in CS| CS Grad Programs: Why you should consider an MS PhD in CS]]
+[[Why you should consider an MS/PhD in CS|CS Grad Programs: Why you should consider an MS PhD in CS]]
 
 [[Introduction| CS Grad Programs: Introduction]]
 
