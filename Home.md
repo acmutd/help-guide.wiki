@@ -24,7 +24,7 @@ Explore the various pages to get started on your success journey!
     * Fellowships and Scholarships
     * Personal Site
     * PhD Applications
-    * Additional resources
+    * [[Additional resources|CS Grad Programs: Additional Resources]]
 * Preparing for CS industry
   * [[Introduction|CS Industry: Introduction]]
   * Game Plan
