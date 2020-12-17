@@ -26,7 +26,7 @@ Explore the various pages to get started on your success journey!
   * [[Additional resources|CS Grad Programs: Additional Resources]]
 * Preparing for CS industry
   * [[Introduction|CS Industry: Introduction]]
-  * Game Plan
+  * [[Game Plan|CS Industry: Game Plan]]
   * Creating a bomb resume
   * Attending Career/Intern Fairs
   * Nailing the technical interview
