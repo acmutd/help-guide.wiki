@@ -14,17 +14,16 @@ Explore the various pages to get started on your success journey!
   * Office Hours
 * Preparing for grad school applications
   * [[Why you should consider an MS / PhD in CS|CS Grad Programs: Why you should consider an MS / PhD in CS]]
-  * How to get into a good CS grad program
-    * [[Introduction|CS Grad Programs: Introduction]]
-    * [[Misconceptions|CS Grad Programs: Misconceptions]]
-    * [[Getting Involved in Research|CS Grad Programs: Getting Involved in Research]]
-    * [[Courses and Tips|CS Grad Programs: Courses and Tips]]
-    * [[Double Majoring and "Mathematical Maturity"|CS Grad Programs: Double Majoring and "Mathematical Maturity"]]
-    * [[CV Progression and Summer Research Internships|CS Grad Programs: CV Progression and Summer Research Internships]]
-    * Fellowships and Scholarships
-    * Personal Site
-    * PhD Applications
-    * [[Additional resources|CS Grad Programs: Additional Resources]]
+  * [[Introduction|CS Grad Programs: Introduction]]
+  * [[Misconceptions|CS Grad Programs: Misconceptions]]
+  * [[Getting Involved in Research|CS Grad Programs: Getting Involved in Research]]
+  * [[Courses and Tips|CS Grad Programs: Courses and Tips]]
+  * [[Double Majoring and "Mathematical Maturity"|CS Grad Programs: Double Majoring and "Mathematical Maturity"]]
+  * [[CV Progression and Summer Research Internships|CS Grad Programs: CV Progression and Summer Research Internships]]
+  * Fellowships and Scholarships
+  * Personal Site
+  * PhD Applications
+  * [[Additional resources|CS Grad Programs: Additional Resources]]
 * Preparing for CS industry
   * [[Introduction|CS Industry: Introduction]]
   * Game Plan
