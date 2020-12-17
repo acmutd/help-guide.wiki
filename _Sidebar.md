@@ -2,7 +2,7 @@
 [[Imposter Syndrome || UTD: Imposter Syndrome]]
 
 # Academics
-[[Picking the Right Classes||Academics: Picking the Right Classes]]
+[[Finding the Right Classes||Academics: Finding the Right Classes]]
 
 # CS Grad Programs
 [[Why you should consider an MS PhD in CS|| CS Grad Programs: Why you should consider an MS PhD in CS]]
