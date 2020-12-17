@@ -7,5 +7,6 @@ Do not use my CV as a template for creating your own (except perhaps my most rec
 Note that I have taken screenshots of my resumes (instead of just providing the pdfs) so that they will not be indexed by daddy G crawlers (sorry for the bad quality in advance!). I attended UTD from Aug 2017 to May 2021 to help you calibrate the dated CVs which I provide.
 
 ## Year 1
-* [CV as of 2018-01-27]()
+* [CV as of 2018-01-27](https://drive.google.com/file/d/1IQ2q_P-2l3hxub5u8rmzLo9wNb21eF0-/view?usp=sharing)
+* [CV as of 2018-04-24](https://drive.google.com/file/d/1GyaPQEjnF5Ff7nNzR38zkY6VS4l-V2c3/view?usp=sharing)
 As a freshman, your focus should be on starting to accumulate research experience ASAP. This means trying to join a research lab: [[see here|CS Grad Programs: Getting Involved in Research]] for more info on doing that. Since I was lucky to partake in the [Clark Summer Research Program](https://honors.utdallas.edu/clark-summer-research-program), I had experience before starting freshman year (albeit in a subfield I wasn't interested in). I leveraged this to get into a subfield that I wanted to pursue (machine learning).
