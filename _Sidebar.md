@@ -1,3 +1,9 @@
+# UTD
+[[Imposter Syndrome || UTD: Imposter Syndrome]]
+
+# Academics
+[[Picking the Right Classes||Academics: Picking the Right Classes]]
+
 # CS Grad Programs
 [[Why you should consider an MS PhD in CS|| CS Grad Programs: Why you should consider an MS PhD in CS]]
 
@@ -10,3 +16,6 @@
 [[Courses and Tips|| CS Grad Programs: Courses and Tips]]
 
 [[Double Majoring and "Mathematical Maturity"|| CS Grad Programs: Double Majoring and "Mathematical Maturity"]]
+
+# CS Industry
+[[Introduction || CS Industry: Introduction]]
