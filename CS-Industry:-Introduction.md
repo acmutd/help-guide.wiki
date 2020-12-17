@@ -1,3 +1,5 @@
+author: mustafa sadriwala, edits:
+
 # Introduction
 
 Congratulations! You've decided you want to take your Computer Science/Software Engineering/ECS degree and go into Industry! Welcome to the sell-out club 😀.
