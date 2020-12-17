@@ -1,4 +1,3 @@
-author: sid devic, edits:
 # Getting Involved in Research
 If you are wanting to pursue a research-based MS or PhD, then the most important aspect of your experiences will be your research.
 There are a couple ways you can do this.
