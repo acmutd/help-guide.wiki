@@ -1,3 +1,11 @@
 author: sid devic, edits:
 # CV Progression and Summer Research
-These two topics pretty much go hand-in-hand.
+These two topics pretty much go hand-in-hand. I have gone ahead and uploaded as many different versions of my CV as I could find starting from my freshman year until I applied to PhD programs. Before your [[imposter syndrome|UTD: Imposter Syndrome]] sets in, I really really want to emphasize that your path my be very different. The point of me sharing each version of my CV is to offer you a better idea about how competitive certain summer research programs may be (especially in machine learning). This will (hopefully) calibrate your expectations with regards to being able to conduct research at other (perhaps more prestigious) universities over each summer.
+
+Do not use my CV as a template for creating your own (except perhaps my most recent). With my current knowledge / experience, I would certainly do things differently within each of the versions which I provide for reference here. Instead, check out the awesome [[resume guide|xx]] section of this guide. Almost everything there will apply to research CVs as well, and I will also note the differences here (once that part is written).
+
+Note that I have taken screenshots of my resumes (instead of just providing the pdfs) so that they will not be indexed by daddy G crawlers (sorry for the bad quality in advance!). I attended UTD from Aug 2017 to May 2021 to help you calibrate the dated CVs which I provide.
+
+## Year 1
+* [CV as of 2018-01-27]()
+As a freshman, your focus should be on starting to accumulate research experience ASAP. This means trying to join a research lab: [[see here|CS Grad Programs: Getting Involved in Research]] for more info on doing that. Since I was lucky to partake in the [Clark Summer Research Program](https://honors.utdallas.edu/clark-summer-research-program), I had experience before starting freshman year (albeit in a subfield I wasn't interested in). I leveraged this to get into a subfield that I wanted to pursue (machine learning).
