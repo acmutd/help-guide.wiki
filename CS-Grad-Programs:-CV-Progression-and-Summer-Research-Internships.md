@@ -9,4 +9,14 @@ Note that I have taken screenshots of my resumes (instead of just providing the 
 ## Year 1
 * [CV as of 2018-01-27](https://drive.google.com/file/d/1IQ2q_P-2l3hxub5u8rmzLo9wNb21eF0-/view?usp=sharing)
 * [CV as of 2018-04-24](https://drive.google.com/file/d/1GyaPQEjnF5Ff7nNzR38zkY6VS4l-V2c3/view?usp=sharing)
-As a freshman, your focus should be on starting to accumulate research experience ASAP. This means trying to join a research lab: [[see here|CS Grad Programs: Getting Involved in Research]] for more info on doing that. Since I was lucky to partake in the [Clark Summer Research Program](https://honors.utdallas.edu/clark-summer-research-program), I had experience before starting freshman year (albeit in a subfield I wasn't interested in). I leveraged this to get into a subfield that I wanted to pursue (machine learning).
+
+As a freshman, your focus should be on starting to accumulate research experience ASAP. This means trying to join a research lab: [[see here|CS Grad Programs: Getting Involved in Research]] for more info on doing that. Since I was lucky to partake in the [Clark Summer Research Program](https://honors.utdallas.edu/clark-summer-research-program), I had experience before starting freshman year (albeit in a subfield I wasn't interested in). I leveraged this to get into a subfield that I did want to pursue (machine learning).
+
+If you look at my [2018-01-27](https://drive.google.com/file/d/1IQ2q_P-2l3hxub5u8rmzLo9wNb21eF0-/view?usp=sharing) CV, you can see that besides my research experience I don't have much on there. You could completely delete the "Volunteer Work" section, that's useless. 
+Furthermore, I only had one real side-project (MyUTD). The other two side projects I listed were just rehashing my research experiences.
+Therefore, I didn't even bother applying for any research internships.
+
+Nonetheless, I did go to every career and intern fair UTD offered (so at least 3 my freshman year). This gave me the important opportunity to build my soft skills and practice talking to recruiters.
+At the time, I was not 100% set on research, so I did try a fair amount to get a SWE internship, although with no success.
+
+By the time of my [2018-04-24](https://drive.google.com/file/d/1GyaPQEjnF5Ff7nNzR38zkY6VS4l-V2c3/view?usp=sharing) CV, I realized that I could start taking advantage of hackathons. Hackathons give you the opportunity to boost your resume with side-projects, and if they are related to aspects of research which you would like to go into, it will give you the opportunity to talk about something research-related during interviews down the line.
