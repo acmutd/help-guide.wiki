@@ -27,7 +27,7 @@ Explore the various pages to get started on your success journey!
 * Preparing for CS industry
   * [[Introduction|CS Industry: Introduction]]
   * [[Game Plan|CS Industry: Game Plan]]
-  * [[Creating a bomb resume|CS Industry: Resume]]
+  * [[Creating a bomb resume|CS Industry: The Resume]]
   * Networking and LinkedIn
   * Attending Career/Intern Fairs
   * Nailing the technical interview
