@@ -4,6 +4,7 @@ author: sid devic, editors:
 I personally pursued a degree in mathematics (pure math concentration) alongside my CS degree. 
 I decided on this at around halfway through my first semester, as I realized that just the CS degree would **not** prepare me for what I wanted to pursue a PhD in (theoretical machine learning).
 In addition, my research advisor had also encouraged me to take plenty of math courses, often saying things like "more math is always good".
+As a reminder, [here](https://github.com/acmutd/help-guide/blob/main/CS_Grad_Programs/4_year_plan.png) was my 4 year degree plan.
 
 Doing a double major at a public university like UTD can really be a pain in the butt and should be considered carefully. 
 For example, there was only a single class overlapping for me (numerical analysis) that was not a core class.
