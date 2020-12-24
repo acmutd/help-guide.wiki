@@ -18,7 +18,7 @@ The decision to pursue a double major should be determined by at least three fac
 
 As I have previously stated, if your goal is to get into a (research-based) graduate program, your focus should be on obtaining and demonstrating research experience and perhaps even research success in the form of published work.
 Experience and success derive from effort and time spent in lab.
-If all your time is spent studying due to your double major, you will have less time to perform research, and less chance to finish or submit a publication.
+If most of your time is spent studying due to your double major, you will have less time to perform research, and less chance to finish or submit a publication.
 Personally, I do think that I could have spent more time in lab if I _did not_ pursue a double major, but I would like to think that I eventually found that balance of research and classwork that allowed me to be reasonably productive in both (did fine in classes, published some stuff during my undergrad).
 
 2. _Are you interested / motivated enough to make it through?_
