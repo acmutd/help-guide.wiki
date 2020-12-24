@@ -41,7 +41,9 @@ With regard to _edification_, these required courses certainly contributed to my
 Furthermore, **taking more math classes does indeed make you better at problem solving**, algebraic manipulations, abstract conceptual thinking, and other useful things that I have found to be particularly helpful in the kind of research I am keen on conducting.
 
 So with regards to all of these three points, you have to _personally_ weigh the value you will receive from your double major vs. the effort and time required to complete it. My personal recommendation would be to not do a double major unless you have a fair amount of credits coming in, and plan to dedicate your first summer to taking courses. For example, I had a friend which didn't have any credits and did the double major in 4 years, but was routinely enrolled in 18-21 hours of cs/math courses. This left him absolutely no time for almost anything else.
-On the other hand, if you are planning to graduate in 5 years you can probably comfortably finish the double major without pushing yourself to that extent.
+
+On the other hand, if you are planning to graduate in 5 years instead of 4, you could probably comfortably finish the double major without pushing yourself to that extent.
+However, then there are also questions about tuition, financials, and whether you think you will be a stronger applicant in another year (remember: things always get _more_ competitive as time passes).
 
 # "Mathematical Maturity"
 A crucial aspect of research in CS that I have personally observed as I gathered information for applying to programs was that many professors are keen on recruiting PhD students with a "strong mathematical maturity".
