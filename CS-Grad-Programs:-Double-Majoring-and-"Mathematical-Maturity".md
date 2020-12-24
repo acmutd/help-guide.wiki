@@ -25,7 +25,7 @@ Personally, I do think that I could have spent more time in lab if I _did not_ p
 
 Motivation or discipline will be a **huge** factor in pursuing a second major. 
 In all likelihood, there is a reason you chose your primary major (be it CS or something else), and that was because it was the subject you found most interesting.
-Now, you may only really be interested in \textit{facets} of a second major.
+Now, you may only really be interested in _facets_ of a second major.
 For example, I was not interested in ODEs / PDEs, abstract algebra, or complex analysis, as these things are usually not used in the aspects of CS that I am interested in. 
 However, due to the relatively restrictive requirements on majors, you do not have much leeway regarding your required courses.
 For example, check out [this](https://blog.torchnyu.com/2020/05/15/the-case-against-double-majors.html) NYU students' opinion on the matter.
