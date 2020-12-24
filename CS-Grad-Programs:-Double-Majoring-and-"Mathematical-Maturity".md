@@ -62,3 +62,4 @@ In this program, you are paired with a PhD student and meet weekly to work throu
 More impressively, you can see what others did [here](https://www.utd-drp.com/file-share).
 
 Ultimately, recognizing that you may not have enough background for your intended research direction is important regardless of your discipline. Working to fill these gaps in your background will help you become a stronger candidate for almost everything moving forward.
+Nonetheless, never forget that **the most important experience that you can have on your CV is computer science research**, not random math courses. These simply serve as a supplement or positive indicator for the rest of your application.
