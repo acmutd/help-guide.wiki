@@ -22,3 +22,9 @@
 [[Introduction | CS Industry: Introduction]]
 
 [[Game Plan | CS Industry: Game Plan]]
+
+[[The Resume|CS Industry: The Resume]]
+
+[[Networking and LinkedIn|CS Industry: Networking and LinkedIn]]
+
+[[Career and Intern Fairs|CS Industry: Career And Intern Fairs]]
