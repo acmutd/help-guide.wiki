@@ -1,13 +1,22 @@
 author: sid devic, edits:
 # Summer Research Internships
-asd
+Each summer, you should try to pursue research based industry/government internships, NSF REU opportunities, or independent research at universities. The motivation is simple: you want to demonstrate that you are proficient at research when applying to graduate schools. A software engineering (SWE) job will not really help you do this, as you are not performing research as a software engineer. Nonetheless, I did spend quite a bit of time and effort in applying to SWE roles my freshman / sophomore year, if only because I was not 100% set on pursuing a PhD at the time. This is completely okay, I don't think most people are completely sure on what they want to do after they graduate (besides vaguely referring to "software engineering"). In fact, during this time period I made a point to keep my options open and attend every career fair, interact with recruiters, and apply for SWE jobs. This built up my confidence and important soft skills which would later help me get a research position. For this reason, I would still recommend younger students to follow a lot of the advice that is listed out in the [[career fair|career and intern fairs]]. It is always beneficial to acquire and improve upon your soft skills, and maybe you find that you'll enjoy SWE more than research!
+
+There are generally three types of research that you can do over the summer:
+1. _Industry / Government Research Internship_
+
+You can perform research at a company or government lab. For example, 
+
+2. _NSF Research Experience for Undergraduates (REU)_
+
+3. _Independent research at a university_
 
 # CV Progression
 I have gone ahead and uploaded as many different versions of my CV as I could find starting from my freshman year until I applied to PhD programs. Before your [[imposter syndrome|UTD: Imposter Syndrome]] sets in, **I really really want to emphasize that your path my be very different**. The point of me sharing each version of my CV is to offer you a better idea about how competitive certain summer research programs may be (especially in machine learning). This will (hopefully) calibrate your expectations with regards to being able to conduct research at other, perhaps more prestigious, universities over each summer. I also want to be as transparent as possible with regards to my advice, and this is only possible when you completely understand my background with regards to a particular application. This allows you to _qualitatively_ understand with some anecdotal evidence what I mean when I write that "CS PhD programs" or "CS REUs" are competitive.
 
 Do not use my CV as a template for creating your own (except perhaps my most recent). With my current knowledge / experience, I would certainly do things differently within each of the versions which I provide for reference here. Instead, check out the awesome [[resume guide|xx]] section of this guide. Almost everything there will apply to research CVs as well, and I will also note the differences here (once that part is written).
 
-Note that I have taken screenshots of my resumes (instead of just providing the pdfs) so that they will not be indexed by daddy G crawlers (sorry for the bad quality in advance!). I attended UTD from Aug 2017 to May 2021 to help you calibrate the dated CVs which I provide.
+I have taken screenshots of my resumes (instead of just providing the pdfs) so that they will not be indexed by daddy G crawlers, so I apologize for the poor image quality in advance! I attended UTD from Aug 2017 to May 2021 to help you calibrate the dates and information across my CV.
 
 ## Year 1
 * [CV as of 2018-01-27](https://drive.google.com/file/d/1IQ2q_P-2l3hxub5u8rmzLo9wNb21eF0-/view?usp=sharing)
