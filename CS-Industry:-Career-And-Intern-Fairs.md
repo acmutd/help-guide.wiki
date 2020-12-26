@@ -4,6 +4,8 @@ These fairs are essentially a place for companies (i.e. recruiters) to meet and 
 
 Note: We'll refer to The Career Expo and ECS Intern Fair jointly as **"Fairs"** from here on out.
 
+\* The locations listed here are relevant as of Dec. 2020 and may have changed in the future. Check online for official locations!
+
 ## Why should you go?
 ### "They just tell you to apply online" 😞 
 Many people are pessimistic about these sort of events and complain that even when you show up recruiters just end up telling you to apply online. Though this may be true for some companies, the majority of recruiters are there to find talent in person that they may not be able to recognize just over a pdf on their application portal. Especially in unique cases where your GPA may not be that great, or you're from a lesser known/regional university, or you simply don't have that much experience, these Fairs can help you stand out in person with other traits that couldn't have been conveyed through an online application.
@@ -18,6 +20,8 @@ I hate to say it but NETWORKING. It isn't everyone's cup of tea but Fairs are a 
 
 ### Reverse-Interviewing**
 Getting face-time with recruiters and engineers is always an opportunity to interview the company! Though usually companies interview students make sure that you are interviewing the company as well because at the end of the day this is your future and you want to make sure you're making the right decision for yourself. We talk about Reverse-Interviewing more in [[this section|CS Industry: Behavioral Interviews]]. The gist here is that you want to get an inside scoop of the company and learn more about their people and values. With this information you can better compare companies in the future when you get multiple offers.
+
+\** Reverse-Interviewing is a term coined by Mustafa Sadriwala and may or may not be an actual word used by normal people
 
 ### Free Swag
 Title speaks for itself. Do you need another reason besides Free Sh*t?
