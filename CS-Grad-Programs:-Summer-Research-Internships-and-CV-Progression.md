@@ -15,7 +15,7 @@ These are NSF funded summer programs created to involve students in research dur
 
 This includes cold-emailing a professor at UTD or any other university, and typically providing your own funding for performing research. If you already live on UTD campus then it is worth, but otherwise you should typically try to only find funded experiences.
 
-I spent some time putting together a [master list](https://docs.google.com/spreadsheets/d/1MtKm6AFkHxh_niUaN6fdUnaNoyQCIRk1VM3qvpcD6ds/edit?usp=sharing) of research internships and REUs that I have looked over or applied for. I also included a CV and some example personal statements for the applications in which I was successful.
+**I spent some time putting together a [master list of research internships](https://docs.google.com/spreadsheets/d/1MtKm6AFkHxh_niUaN6fdUnaNoyQCIRk1VM3qvpcD6ds/edit?usp=sharing) and REUs that I have looked over or applied for.** I also included a CV and some example personal statements for the applications in which I was successful.
 
 Finding a summer research experience can be difficult to start with, especially if you have had no previous research experiences. For this reason, I would recommend you to, firstly, not freak out if you don't have anything your first or second summer. Instead, focus on gaining research experience at or around UTD. You can find out how to do that in the [[getting involved in research|CS Grad Programs: Getting Involved in Research]] section of this guide!
 
