@@ -5,11 +5,33 @@ Each summer, you should try to pursue research based industry/government interns
 There are generally three types of research that you can do over the summer:
 1. _Industry / Government Research Internship_
 
-You can perform research at a company or government lab. For example, 
+You can perform research at a company or government lab. For example, Fermilab, Sandia National Labs, Johns Hopkins Applied Physics Labs, Microsoft Research, etc.
 
 2. _NSF Research Experience for Undergraduates (REU)_
 
+These are NSF funded summer programs created to involve students in research during their undergraduate career.
+
 3. _Independent research at a university_
+
+This includes cold-emailing a professor at UTD or any other university, and typically providing your own funding for performing research. If you already live on UTD campus then it is worth, but otherwise you should typically try to only find funded experiences.
+
+I spent some time putting together a [master list](https://docs.google.com/spreadsheets/d/1MtKm6AFkHxh_niUaN6fdUnaNoyQCIRk1VM3qvpcD6ds/edit?usp=sharing) of research internships and REUs that I have looked over or applied for. I also included a CV and some example personal statements for the applications in which I was successful.
+
+Finding a summer research experience can be difficult to start with, especially if you have had no previous research experiences. For this reason, I would recommend you to, firstly, not freak out if you don't have anything your first or second summer. Instead, focus on gaining research experience at or around UTD. You can find out how to do that in the [[getting involved in research|CS Grad Programs: Getting Involved in Research]] section of this guide!
+
+There are some differences with normal internships and REUs. For normal SWE internships, you will not need letters of recommendation. For REUs, you will probably need 1, if not 2 letters. Ideally, all your letters come from professors you do research with. However, if you are a younger undergrad and have only done research with a single lab, it's probably okay to only have one of your letters come from a course professor (although that letter will generally be useless). By the time you get to PhD applications, your goal should be to have all 3 required letters come from professors you have performed research with.
+
+Since rec letters are required to participate in REUs, you are probably not going to have much luck as a first semester freshman unless you had participated in research before you started university. In addition, the [NSF REU Program Solicitation](https://www.nsf.gov/pubs/2019/nsf19582/nsf19582.htm) itself states that:
+
+```
+"Historically, the vast majority of REU participants have been junior- or senior-level undergraduate students 
+who have typically already committed to a major in science or engineering. So that the REU program can succeed 
+in attracting students into science and engineering who might not otherwise consider those majors and careers, 
+projects are encouraged to involve students at earlier stages in their college experience. Some REU projects 
+effectively engage first-year and second-year undergraduates by developing partnerships with community colleges."
+```
+Translation: you are competing against junior and senior level undergrads so you probably won't be selected as a Freshman unless you are absolutely outstanding. However, it does also mean that there could be REU programs targeted towards Freshman / Sophomores. I remember running into some, but unfortunately cannot find any as of writing.
+
 
 # CV Progression
 I have gone ahead and uploaded as many different versions of my CV as I could find starting from my freshman year until I applied to PhD programs. Before your [[imposter syndrome|UTD: Imposter Syndrome]] sets in, **I really really want to emphasize that your path my be very different**. The point of me sharing each version of my CV is to offer you a better idea about how competitive certain summer research programs may be (especially in machine learning). This will (hopefully) calibrate your expectations with regards to being able to conduct research at other, perhaps more prestigious, universities over each summer. I also want to be as transparent as possible with regards to my advice, and this is only possible when you completely understand my background with regards to a particular application. This allows you to _qualitatively_ understand with some anecdotal evidence what I mean when I write that "CS PhD programs" or "CS REUs" are competitive.
