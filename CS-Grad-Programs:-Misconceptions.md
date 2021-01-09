@@ -38,7 +38,7 @@ Once you do get a CS PhD, you are still welcome in industry, and may even get a 
 Nonetheless, you will not be poor. Prof. Dave Andersen (CMU) put [this really helpful guide](https://da-data.blogspot.com/2016/09/finances-for-cs-phd-students.html) together for a perspective on CS PhD finances. tldr: expect to not pay any tuition, have something like a 2.5k stipend, and be able to earn 20k+ each summer if you want to pursue an outside summer internship. This leaves you with enough money to live and max out your roth IRA each year! (see also [this](https://www.quora.com/What-are-the-expenses-of-a-Computer-Science-PhD-student-from-top-universities-like-Stanford-MIT-Caltech-CMU-etc-How-much-of-a-stipend-is-given-Is-there-support-for-students-who-don%E2%80%99t-have-money-but-are-good-in-research) quora post).
 
 
-### What if I have a financial burden during my undergraduate?
+### "What if I have a financial burden during my undergraduate?"
 I personally see this as one of the most legitimate and pressing issues with regards to getting more students from non-traditional backgrounds involved in research.
 If you are funding your own undergraduate education without the help of your family and/or need to work part time to pay for your rent and bills, doing (unpaid, at least to start with) research at your university for 20-30 hours a week may not be a viable option.
 
