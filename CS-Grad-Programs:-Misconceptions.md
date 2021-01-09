@@ -24,6 +24,20 @@ All these examples were taken from [this](https://phdadvice.carrd.co/) advice co
 
 Do keep in mind, however, that a great GPA can really be a boon for you to acquire summer internships. I know of at least two internships from the **[research internship master list](https://docs.google.com/spreadsheets/d/1MtKm6AFkHxh_niUaN6fdUnaNoyQCIRk1VM3qvpcD6ds/edit?usp=sharing)** which I put together which look through their applicants ordered by GPA. It sometimes pays to have a good GPA!
 
+### "Ok, won't I be poor af though?"
+For STEM PhD students, every reputable (translation: mid to top tier) university will fully pay your tuition and provide a living stipend of somewhere between 20-35k based on location. 
+However, you may be required to serve as TAs for some semesters, similar to how you may have had graduate TAs during your time at UTD. 
+Now, I do understand that 20-35k is not by any means comparable to CS salaries in industry.
+My friends and peers had starting (new-grad) salaries / total compensation (TC) at FAANG level or above companies (facebook, amazon, google, quantitative hedge funds, etc.) of between 120-205k+.
+Even non-FAANG Dallas area companies pay between 85-120k for _new grads_.
+This is something that you will have to accept. 
+One can argue that CS new grad salaries are extremely inflated, but it does not change the reality that you will be earning much less than your peers for the next 4-6 years.
+
+Once you do get a CS PhD, you are still welcome in industry, and may even get a starting TC slightly higher than new-grad BS students. Yet, if a high salary is your goal, it is certainly faster to avoid the PhD all-together and just start working right away. Put it this way: at the given salary levels, the **opportunity cost of a PhD in CS is somewhere between $400k to $800k** (pre-tax, assuming some level of promotion after 2 years). With these kind of figures, it is clear that you **should not pursue a PhD (at least in CS) for the money.**
+
+Nonetheless, you will not be poor. Prof. Dave Andersen (CMU) put [this really helpful guide](https://da-data.blogspot.com/2016/09/finances-for-cs-phd-students.html) together for a perspective on CS PhD finances. tldr: expect to not pay any tuition, have something like a 2.5k stipend, and be able to earn 20k+ each summer if you want to pursue an outside summer internship. This leaves you with enough money to live and max out your roth IRA each year! (see also [this](https://www.quora.com/What-are-the-expenses-of-a-Computer-Science-PhD-student-from-top-universities-like-Stanford-MIT-Caltech-CMU-etc-How-much-of-a-stipend-is-given-Is-there-support-for-students-who-don%E2%80%99t-have-money-but-are-good-in-research) quora post).
+
+
 ### What if I have a financial burden during my undergraduate?
 I personally see this as one of the most legitimate and pressing issues with regards to getting more students from non-traditional backgrounds involved in research.
 If you are funding your own undergraduate education without the help of your family and/or need to work part time to pay for your rent and bills, doing (unpaid, at least to start with) research at your university for 20-30 hours a week may not be a viable option.
