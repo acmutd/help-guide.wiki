@@ -1,4 +1,5 @@
-\subsection{``I'm not smart though.''}
+# Misconceptions about pursuing graduate study
+### "I'm not smart enough"
 Smart is a stupid word.
 There's this misconception that one must be ``smart'' to pursue a PhD. 
 Having met plenty of people at UTD whom I consider (far) smarter and brighter than me, I believe there is a conflation between working hard and being smart. 
