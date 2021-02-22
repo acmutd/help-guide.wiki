@@ -26,3 +26,5 @@
 [[Networking and LinkedIn|CS Industry: Networking and LinkedIn]]
 
 [[Career and Intern Fairs|CS Industry: Career And Intern Fairs]]
+
+[[The Behavioral Interview|CS Industry: Behavioral Interview]]
