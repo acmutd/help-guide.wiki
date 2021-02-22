@@ -19,7 +19,7 @@ Moreover, your interactions can teach you what to say and what not to say in fut
 I hate to say it but NETWORKING. It isn't everyone's cup of tea but Fairs are a great way to network with companies and create future contacts. Check out [[this page|CS Industry: Networking and LinkedIn]] for more info on networking.
 
 ### Reverse-Interviewing**
-Getting face-time with recruiters and engineers is always an opportunity to interview the company! Though usually companies interview students make sure that you are interviewing the company as well because at the end of the day this is your future and you want to make sure you're making the right decision for yourself. We talk about Reverse-Interviewing more in [[this section|CS Industry: Behavioral Interviews]]. The gist here is that you want to get an inside scoop of the company and learn more about their people and values. With this information you can better compare companies in the future when you get multiple offers.
+Getting face-time with recruiters and engineers is always an opportunity to interview the company! Though usually companies interview students make sure that you are interviewing the company as well because at the end of the day this is your future and you want to make sure you're making the right decision for yourself. We talk about Reverse-Interviewing more in [[this section|CS Industry: Behavioral Interview]]. The gist here is that you want to get an inside scoop of the company and learn more about their people and values. With this information you can better compare companies in the future when you get multiple offers.
 
 \** Reverse-Interviewing is a term coined by Mustafa Sadriwala and may or may not be an actual word used by normal people
 
@@ -100,7 +100,7 @@ Practice saying this elevator pitch to yourself in the mirror, to your parent(s)
 		- maintain eye contact (but don't stare)
 		- Answer questions when prompted
 - Answering Questions (STAR Format)
-	- We talk more about STAR in the [[Behavioral Interview Section|CS Industry: The Behavioral Interview]]
+	- We talk more about STAR in the [[Behavioral Interview Section|CS Industry: Behavioral Interview]]
 	- outline the **S**ituation, describe the **T**ask, tell them what **A**ction(s) you took, and explain your **R**esults.
 - Ask Questions
 	- Ask them important questions about their opportunities, company values, work-life balance (i.e. the things you care about when picking a job!)
