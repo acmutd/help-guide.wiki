@@ -1,5 +1,3 @@
-author: sid devic, editors:
-
 # Should I Double Major?
 I personally pursued a degree in mathematics (pure math concentration) alongside my CS degree. 
 I decided on this at around halfway through my first semester, as I realized that just the CS degree would **not** prepare me for what I wanted to pursue a PhD in (theoretical machine learning).
