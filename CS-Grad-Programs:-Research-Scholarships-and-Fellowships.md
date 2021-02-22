@@ -30,8 +30,11 @@ When you sit down to start writing all the parts of the Goldwater application, k
 * (Example: Ph.D. in Molecular Biology. Conduct research in biomedical science and teach at the university level.) 
 * (200 character limit including spaces.)
 ```
-##### Response:
+##### Response
 Ph.D. in Computer Science. Conduct fundamental research in theoretical machine learning investigating generalization bounds of neural networks while teaching at the university level.
+
+##### Notes
+This one is actually tougher than it seems. In 200 characters, you want to try to share the "theme" of the research you are keen on conducting. Try to read through what
 ##
 
 #### Research Statement
