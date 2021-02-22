@@ -72,7 +72,7 @@ Why are you selling your soul to industry? pride? money? I don't care. But it's 
 
 ## When
 
-Figuring out the right time for the right opportunities is important and I will try to discuss this in detail in the Game Plan section.
+Figuring out the right time for the right opportunities is important and I will try to discuss this in detail in the [[Game Plan|CS Industry: Game Plan]] section.
 
 ## How
 
