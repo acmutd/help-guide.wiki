@@ -51,10 +51,22 @@ As a freshman, your focus should be on starting to accumulate research experienc
 If you look at my [2018-01-27](https://drive.google.com/file/d/1IQ2q_P-2l3hxub5u8rmzLo9wNb21eF0-/view?usp=sharing) CV, you can see that besides my research experience I don't have much on there. You could completely delete the "Volunteer Work" section, that's useless. 
 Furthermore, I only had one real side-project (MyUTD). The other two side projects I listed were just rehashing my research experiences.
 Therefore, I didn't even bother applying for any research internships.
+However, note that there are some REUs / summer programs _indented_ for students without any research experience, or perhaps for minorities (which includes women and/or racial minorities) with no research experience. If you fall under these categories, I urge you to look for more information on google (unfortunately, I don't have any experience here). You could very well be able to land research internships this way, and you should certainly take advantage of it.
 
-Nonetheless, I did go to every career and intern fair UTD offered (so at least 3 my freshman year). This gave me the important opportunity to build my soft skills and practice talking to recruiters.
+In addition, I went to every career and intern fair UTD offered (so at least 3 my freshman year). This gave me the important opportunity to build my soft skills and practice talking to recruiters.
 At the time, I was not 100% set on research, so I did try a fair amount to get a SWE internship, although with no success.
+Furthermore, by the time of my [2018-04-24](https://drive.google.com/file/d/1GyaPQEjnF5Ff7nNzR38zkY6VS4l-V2c3/view?usp=sharing) CV, I realized that I could start taking advantage of hackathons. Hackathons give you the opportunity to boost your resume with side-projects, and if they are related to aspects of research which you would like to go into, it will give you the opportunity to talk about something research-related during interviews down the line.
 
-By the time of my [2018-04-24](https://drive.google.com/file/d/1GyaPQEjnF5Ff7nNzR38zkY6VS4l-V2c3/view?usp=sharing) CV, I realized that I could start taking advantage of hackathons. Hackathons give you the opportunity to boost your resume with side-projects, and if they are related to aspects of research which you would like to go into, it will give you the opportunity to talk about something research-related during interviews down the line.
+Although I ended up staying the summer at UTD, I was able to work at two research labs and also took some summer courses to get ahead on my degree plan. This option lets you build out your resume to be stronger down the line! Try to do useful / fun stuff during the summer after freshman year, you probably won't have time like this again :).
 
 ## Year 2
+* [CV as of 2018-10-29](https://drive.google.com/file/d/1gTr1zZHTInhL_kaTGN8NX8lZxCO6Z602/view?usp=sharing)
+
+By my second year, I was able to land a research-based government contract internship with the above resume. My only tip here is to apply to REUs as well as perhaps government research positions. However, given the choice of both, always go with the REU (even if it is not at a "well-known" university). This is because the REU will allow you to receive not only a recommendation letter, but perhaps even a publication down the line. This probably won't happen, even in a research-focused government contract role, as the latter tends to be more about _applying_ research to problems.
+
+Nonetheless, both will help you land a more competitive REU the following summer, which is arguably the most important.
+
+## Year 3
+* [CV as of 2019-09-29](https://drive.google.com/file/d/1OqNdHZjswODMbEUUpBsBXePnPNi8V5VP/view?usp=sharing)
+
+By my third year, I was fortunate to have a simple publication. Using the above resume, I was able to have plenty of choice with regards to where I wanted to spend the summer before my senior year. I encourage you to apply to 10-15 REUs if you are seriously shooting for one, since they can be quite competitive. I applied for 12 REUs / summer research programs, and was accepted into 5. Each program had anywhere from 200-2000 applications for a relatively small number of positions. I ended up working at Washington University in St. Louis with an absolutely wonderful professor who later wrote me a recommendation letter for grad school apps.
