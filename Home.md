@@ -28,7 +28,7 @@ Explore the various pages to get started on your success journey!
   * [[Creating a bomb resume|CS Industry: The Resume]]
   * [[Networking and LinkedIn|CS Industry: Networking and LinkedIn]]
   * [[Attending Career/Intern Fairs|CS Industry: Career And Intern Fairs]]
-  * Navigating Behavioral Interviews
+  * [[Navigating Behavioral Interviews|CS Industry: Behavioral Interview]]
   * Nailing the Technical Interview
   * How to get a full-time offer
   * Negotiating multiple offers
