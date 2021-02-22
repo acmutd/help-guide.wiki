@@ -1,4 +1,3 @@
-author: sid devic, edits:
 # Summer Research Internships
 Each summer, you should try to pursue research based industry/government internships, NSF REU opportunities, or independent research at universities. The motivation is simple: you want to demonstrate that you are proficient at research when applying to graduate schools. A software engineering (SWE) job will not really help you do this, as you are not performing research as a software engineer. 
 
