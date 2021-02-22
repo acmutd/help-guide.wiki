@@ -13,7 +13,6 @@ Explore the various pages to get started on your success journey!
   * [[Finding the Right Classes|Academics: Finding the Right Classes]]
   * Office Hours
 * Preparing for grad school applications
-  * [[Why you should consider an MS / PhD in CS|CS Grad Programs: Why you should consider an MS / PhD in CS]]
   * [[Introduction|CS Grad Programs: Introduction]]
   * [[Misconceptions|CS Grad Programs: Misconceptions]]
   * [[Getting Involved in Research|CS Grad Programs: Getting Involved in Research]]
