@@ -96,6 +96,18 @@ My experiences in my grandma’s classes ultimately inspired me to study math in
 ##### Notes
 This was by far the hardest portion of the application for me, as I really didn't have any obstacles from this category. I had to dig deep to find something relevant, and even that was not relevant to the _research I wanted to eventually conduct_. My advice is to be honest here (especially if you are a minority or come from a tough background: own it!), but if you can tie the prompt back to your research I think you'll be even better off! **Research dense is the way to go!**
 ##
+That's the bulk of the application. There are other parts where you describe research projects: my advice for those would be to describe exactly what **you** contributed to the project. E.g.:
+```
+Description of research, including your involvement in AND contribution to the project.
+(1000 character limit including spaces)
+```
+##### Response
+Maximum margin classifiers are a family of classifiers where the decision boundary they learn sits exactly in between the different classes of data (if the data is linearly separable), thereby maximizing the margin, or distance, to each class. Our project attempted to create maximum margin neural networks in order to improve the performance of neural networks (NNs) on unseen data points.
+
+I implemented our method for margin maximization in Tensorflow, testing and debugging it on a variety of binary image datasets. Our method sampled random points from hyperspheres of varying radius centered at each real data point. I utilized open source image processing packages to load in images, then sampled from hyperspheres centered at each image in data space. During training, this “fake” data artificially pushes the margins of our learned NNs towards max margin boundaries. This work was an independent study between a faculty mentor and me.
+
+##### Notes
+etc. etc. That's pretty much it. There is a "research skills" section, but I don't really know how much that matters...
 
 #### Research Statement
 
