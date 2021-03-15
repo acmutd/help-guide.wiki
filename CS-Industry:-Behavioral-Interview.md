@@ -35,13 +35,36 @@ As an example here's how I might briefly respond to a question on a passion proj
 
 As part of my time with ACM UTD I worked on a general guide to navigating industry when coming out of the Engineering and Computer Science school at UTD. The overall goal of the project was to create a guide that could give people all the information my peers and I had learned while at UTD and all the things we could tell our younger selves. My role in this project was to create a comprehensive guide on getting into the tech industry since that's what I had experience with. I wrote around 8-10 articles over the course of a semester and asked a trusted peer to help me edit and revise them. We were able to publish the entire guide using GitHub Wikis and now it's available to anyone interested in pursuing an ECS education at UTD!
 
-This was a pretty succinct response and you usually want to expand a little more on the Task and the Action part of your answer to make sure the interviewer gets a good picture of your particular involvement was.
+This was a pretty succinct response and you usually want to expand a little more on the Task and the Action part of your answer to make sure the interviewer gets a good picture of your particular involvement.
 
 Also, this response format is tried-and-trusted but you don't have to follow it super precisely. It's more of a guideline rather than a law so feel free to skip around or add extra information even if it doesn't fit into the format if you think it could be relevant to your answer.
 
-## The Reverse-Interview
-- at the end they'll always ask if you have questions
-- always prepare some questions beforehand that you are interested in asking
-- if you are sitting with someone in HR/manager then you can ask about the internship/job program and what sort of projects people have worked on in the past
-- if you are sitting with an Engineer then ask them what sort of tech they work on, their career path, the day-to-day tasks they manage
-- you can also ask questions about company culture: i.e. are their socials, what's their relationship with their coworkers/manager, what do they wish they could change about the company
+## The Reverse-Interview*
+An interviewer will always end by asking you if you have any questions for them. NEVER let this opportunity go to waste by just saying "umm no I don't think so." Or "No, I think I'm good."
+
+### Why this is a significant
+You only get a finite number of interviews so try to squeeze as much as you can out of them as they are your gateway into a company and their culture. Asking questions at this stage can allow you to better understand the company's work environment and potentially hint at any red flags that may you not want to work there in the future. By asking questions at the end of your interview that are thoughtful you can be perceived an enthusiastic applicant who isn't just there because they have to be. Also, by asking your own questions at the end you have an opportunity to personalize the interview and make yourself seem more memorable as the ending conversations aren't the same old questions the interviewer has asked 20 other people for the same position.
+
+### The Right Questions
+When I talk about the Reverse-Interview it's more related to conceptual or cultural questions not really statistical ones. Don't get me wrong sometimes you just need to know the plain facts, for example you definitely should know the working hours, the salary, the benefits, etc. before you start a position. But these type of statistical questions can be asked to your recruiter or maybe looked up on the internet after your interview, your interviewer probably wouldn't even know these type of stats off the top of their head anyway.
+
+
+At the beginning of most interviews, your interviewer will introduce themselves and probably provide a job title. I try to take a couple of notes during my interviews especially during this ending portion and include a note at the start to keep their job title/position in mind when asking questions at the end. If you don't happen to remember this detail then it's also not a big deal to simply touchback on it and ask "Oh I think I remember you mentioning what you do but I forgot could you remind me what it is?" or something to that extent. 
+
+Try to base your questions off what you already know about the interviewer as they're likely to get you better responses.
+#### When your interviewer is someone in HR or a manager
+Ask them about the internship/job program and what it entails. What sort of projects have people done in the past? What things have stood out to them about certain projects in the past as interesting or exciting. You can also talk to them about past interns/new-grads and their interactions with them, do interns interact with management a lot or does it depend on the manager?
+
+#### When your interviewer is an engineer or someone in a position you are interested in
+Ask them about their day-to-day tasks and activities. Do they usually do the types of activities they expect to do in a day? Do they have the same tasks every day? Do they work in a high-pressure environment and do they enjoy that? On average how often are they working on tasks that they want to work on?
+
+You could also ask them about technical details about their jobs (probably without going into too much detail) such as whether they work on web, back-end, database, cybersecurity teams or something else. What sorts of tools or technology their team uses and if they knew that before they got the job or picked it up afterwards.
+
+One of my favorite things to do and probably the most helpful for me was to talk to current engineers about their career trajectory/path. How did they get to where they were? Did they switch fields or switch areas of interest a lot? Was it hard to land their current job? Why did they move from their past position to this one? These sort of career questions can really both help you find your own path and normalize how different and unique everyone's path can be.
+
+#### Regardless of the interviewer..
+Ask about the company and its culture. What's their favorite part about coming in to work? How close are they with their manager or team? What's something they wish they could change about their workplace/job? Does the company have a lot of socials/events that they've attended?
+
+Clearly there are a lot of different sorts of questions you could ask and definitely not enough time to get to all of them. Try to pick a few base questions that can help to kick-off this final conversation and let natural flow prompt further ones. Something that can really help you to narrow your choice of questions is thinking about what you yourself value/appreciate in a company/job. Do you want the company to have a lot of philanthropic causes? Ask about it. Do you care if the work environment is high-pressured or would you rather be in a laidback setting? Ask about it. I tried to address this prioritization process more in the [Where section](https://github.com/acmutd/help-guide/wiki/CS-Industry%3A-Introduction#where) of [[The Introduction|CS Industry: Introduction]].
+
+*The Reverse-Interview was a term coined by Mustafa Sadriwala and may or may not be an actual word
