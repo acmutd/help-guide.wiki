@@ -116,20 +116,17 @@ The GRFP is perhaps one of the most important fellowships you will apply for. Yo
 
 Unlike the Goldwater, you do not need to be nominated by your university for this (as of Feb. 2021). This means that there are more applicants from each university, and also that universities like MIT and Harvard have many students who receive this fellowship. Nonetheless, there are always a few students from UTD each year who also receive it.
 
+I was awarded Honorable Mention when I applied my senior year. Here are my application materials: [personal statement](https://drive.google.com/file/d/1Ck6FkWP9rr3EA-OZYoKdTQ19gUiV2XT2/view?usp=sharing), [research statement](https://drive.google.com/file/d/1C4a7xizvFxjgGa-qR7cQDg-rz3kXMinn/view?usp=sharing), [feedback / reviews on my application from NSF](https://drive.google.com/file/d/1zeQnIyaUbQ7pVl4dBnB1s4vgapqjS9K2/view?usp=sharing). Note that the GRFP is essentially a more intense Goldwater in that the research statement and personal statements are significantly longer. There is also a focus on "broader impacts" of both your research and extra-curricular activities: this is something I did not expect when applying for competitive research scholarships. I.e. my experiences in student organizations at UTD actually came in handy!
 
+Honorable mention doesn't give you any $$, so it's just a line that you stick on your resume. You can apply for the GRFP a total of two times, and this can be split across undergrad and grad school (i.e. can apply once in undergrad, and again in grad). To get a general idea of the selection process, I recommend carefully reading through the [GRFP program solicitation](https://www.nsf.gov/pubs/2020/nsf20587/nsf20587.htm). **Make sure you look for the updated one for the year you are applying for.** Some things may change between years!
 
+Similar to Goldwater, get every professor you know to read your application and give you feedback. I had 5 professors who gave me feedback, in addition to some of my friends. In addition, getting feedback from previous GRFP winners / Honorable mentions can also be helpful.
 
+I'm not going to go too much into detail about what you should focus on in the application, because there are a whole lot of resources online:
+* [Compiled Successful NSF GRFP Apps](https://docs.google.com/spreadsheets/d/1xoezGhbtcpg3BvNdag2F5dTQM-Xl2EELUgAfG1eUg0s/edit?usp=sharing) - This HUGE list of successful apps was compiled by [Alex Lang](https://www.alexhunterlang.com/nsf-fellowship). I heavily referenced many of the apps when writing my own GRFP and DoD apps. He also lists many more additional resources on the "Tips for Getting Started" section on [this page](https://www.alexhunterlang.com/nsf-fellowship) of his site.
 
-
-
-
-
-
-
-
-
-
-
+## Department of Defense (DoD NDSEG)
+This is similar to the GRFP in that it is a competitive scholarship which funds two to three years of your graduate study. It actually pays out a *higher* stipend than the GRFP! Most people work on GRFP first, then copy pasta their stuff into the DoD NDSEG application. You also have to focus a bit on a particular application of your work within the DoD, which you can get your advisor to help you out with. Here were my application materials: [personal statement](https://drive.google.com/file/d/1dJfZMUn8ZFK-8jM6sqDk6tzv0PytrMH4/view?usp=sharing), [research statement](https://drive.google.com/file/d/13qdbdL-2RZ3L6_4_vpWPQdwq3HpyK2nJ/view?usp=sharing).
 
 
 
