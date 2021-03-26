@@ -65,7 +65,7 @@ Existing CoLT techniques designed for general classifiers may be antiquated for 
 
 ##### Notes
 This is the first ``meaty`` response. It goes without saying that for each of these responses you should draft, draft, and then draft again, all while having friends and professors giving you feedback at each step. My approach to this prompt was: 
-1. First introduce a problem in the (sub)field I am interested in researching, why it is important, and state my goals. 
+1. First introduce a problem (or in particular, a set of problems) in the (sub)field I am interested in researching, why they are important, and state my goals. 
 2. Next, I propose a class of solutions which I am interested in studying. 
 3. I then state why I am / will be qualified to conduct this research. 
 4. I close with a summary and plan to achieve my goals. 
