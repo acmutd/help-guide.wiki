@@ -4,7 +4,9 @@ There are a variety of competitive fellowships / scholarships available for you 
 
 
 ## UTD Undergraduate Research Scholar Awards (URSA)
-[UTD URSA](https://oue.utdallas.edu/research/undergraduate-research-grants) is a local UTD scholarship worth a small sum of money ($500). It is essentially a way to begin padding the Awards / Honors section of your CV. There isn't really much to say about it, however I highly encourage you to apply every possible time. It is great practice for developing the writing skills required for the following, more comprehensive applications. Here are my two successful URSA applications: [2018](https://drive.google.com/file/d/1TDRthL6PUeAK3fBni3TLCoOSsLV209RO/view?usp=sharing), [2019](https://drive.google.com/file/d/1pUUfervmt4hUpzBANyrMjOb3TvwRYcuR/view?usp=sharing) (I didn't receive it freshman year). It also gives you the chance to practice delivering your research to an audience of laymen on presentation day.
+[UTD URSA](https://oue.utdallas.edu/research/undergraduate-research-grants) is a local UTD scholarship worth a small sum of money ($500). It is essentially a way to begin padding the Awards / Honors section of your CV. There isn't really much to say about it, however I highly encourage you to apply every possible time. It is great practice for developing the writing skills required for the following, more comprehensive applications. In fact, there is a direct line from practicing applying to URSA as a Fr/Sph, then applying to Goldwater as Sph/Ju, then applying to the [[big daddy fellowships|CS Grad Programs: NSF GRFP and DoD NDSEG]] senior year. 
+
+Here are my two successful URSA applications: [2018](https://drive.google.com/file/d/1TDRthL6PUeAK3fBni3TLCoOSsLV209RO/view?usp=sharing), [2019](https://drive.google.com/file/d/1pUUfervmt4hUpzBANyrMjOb3TvwRYcuR/view?usp=sharing) (I didn't receive it freshman year). It also gives you the chance to practice delivering your research to an audience of laymen on presentation day.
 
 ## Goldwater
 The Barry Goldwater Scholarship is the most competitive undergraduate scholarship you can apply for. Each undergraduate institution may only select four students TOTAL (and recently also one transfer student) to apply for the scholarship. They are usually in their 2nd or 3rd year (seniors cannot apply). The award is a modest $6k, but the scholarship itself is extremely prestigious, and if you are awarded it you should expect to go to a top university. For transparency, I was nominated by UTD but unfortunately did not receive the award.
@@ -19,6 +21,8 @@ This was the least transparent part of the process for me since I had not applie
 * Extensive research experience
 * Hopefully some publications
 * 3 Letters of reference
+
+[Here](https://drive.google.com/file/d/1aLwmeKC3O29ZPY49oVf8mmugJMSQUfam/view?usp=sharing) is my entire (and final) Goldwater submission. This was _after_ I was informed of my nomination by UTD (e.g. it was my second submission), so it reflects what UTD and Dr. Dow think is an "okay" submission to the national Goldwater competition. The initial version you submission may still undergo significant changes once you are nominated, since Dr. Dow will grill you on each of the questions and your motivations. 
 
 This can be difficult (especially the last two) if you are only a sophomore. However, you can apply both your sophomore and junior year, and I encourage you to do both. Even if you are not selected your sophomore year, you'll have a much clearer idea of the process and perhaps stand a better chance the following year. Nonetheless, even getting nominated is quite good, you can position yourself near the top of all STEM students at UTD (who are planning to pursue a PhD).
 
@@ -110,11 +114,5 @@ I implemented our method for margin maximization in Tensorflow, testing and debu
 etc. etc. That's pretty much it. There is a "research skills" section, but I don't really know how much that matters...
 
 #### Research Statement
-
-
-
-
-
-
-
+This is one of the most important parts of the application, and is what you should spend a good chunk of time on. Again, [here](https://drive.google.com/file/d/1aLwmeKC3O29ZPY49oVf8mmugJMSQUfam/view?usp=sharing) is my entire application, and the research statement is the three pages at the very end. My advice: sit down with your faculty advisor early to come up with this project. Then, write many many drafts. You can also use a project which you have already begun (like I did). This is where your experience applying to URSA will be helpful. Write many many drafts and ask your friends to look it all over each time. Your faculty advisor(s) also have plenty of grant writing experience, and can help you out a lot if you pester them enough. Good luck!
 
