@@ -19,7 +19,8 @@ Explore the various pages to get started on your success journey!
   * [[Courses and Tips|CS Grad Programs: Courses and Tips]]
   * [[Double Majoring and "Mathematical Maturity"|CS Grad Programs: Double Majoring and "Mathematical Maturity"]]
   * [[Summer Research Internships and CV Progression|CS Grad Programs: Summer Research Internships and CV Progression]]
-  * [[Research Scholarships and Fellowships|CS Grad Programs: Research Scholarships and Fellowships]]
+  * [[URSA and Goldwater Scholarships |CS Grad Programs: URSA and Goldwater Scholarships]]
+  * [[NSF GRFP and DoD NDSEG |CS Grad Programs: NSF GRFP and DoD NDSEG]]
   * [[PhD Applications|CS Grad Programs: PhD Applications]]
   * [[Additional resources|CS Grad Programs: Additional Resources]]
 * Preparing for CS industry
